@@ -1,8 +1,24 @@
 <p align="center">
-  <a href="https://gdg.community.dev/gdg-on-campus-politeknik-elektronika-negeri-surabaya-surabaya-indonesia/"><img src="./assets/banner.svg" width="100%" alt="GDG on Campus PENS. Belajar dan bikin proyek bareng di Surabaya." /></a>
+  <a href="https://gdg.community.dev/gdg-on-campus-politeknik-elektronika-negeri-surabaya-surabaya-indonesia/"><img src="./assets/banner-ascii.svg" width="100%" alt="GDG on Campus PENS dengan logo ASCII. Belajar dan bikin proyek bareng di Surabaya." /></a>
 </p>
 
 Kami komunitas developer mahasiswa di **Politeknik Elektronika Negeri Surabaya**. Kami belajar lewat praktik, berbagi apa yang kami temukan, dan mengerjakan proyek bareng. Mahasiswa dari semua program studi boleh ikut.
+
+## Maskot komunitas
+
+<p align="center"><img src="./assets/community-avatar.png" width="240" alt="Empat karakter berwarna merah, hijau, biru, dan kuning mengelilingi logo GDG on Campus PENS." /></p>
+
+Empat karakter ini tampil di [avatar GitHub GDG on Campus PENS](https://github.com/Google-Developer-Group-on-Campus-PENS).
+
+## Core Team
+
+| Bagian | Peran dan tim |
+| --- | --- |
+| Kepemimpinan | Lead dan Co-Lead |
+| R&D · 7 bidang teknis yang tercantum | Web Development, Mobile Development, UI/UX, Machine Learning, Cloud Computing, Embedded Development, Cyber Security |
+| Operasional · 3 tim yang tercantum | Public Relations, Event Manager, Creative and Design |
+
+Struktur ini dirangkum dari daftar peran di [halaman resmi chapter](https://gdg.community.dev/gdg-on-campus-politeknik-elektronika-negeri-surabaya-surabaya-indonesia/#organizers) dan [acara rekrutmen Core Team 2026](https://gdg.community.dev/events/details/google-gdg-on-campus-politeknik-elektronika-negeri-surabaya-surabaya-indonesia-presents-unlock-your-potential-with-gdgoc/).
 
 ## Kegiatan komunitas
 
